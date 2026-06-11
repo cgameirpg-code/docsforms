@@ -1,0 +1,74 @@
+<div id="letterPage">
+    <div class="envelope" onclick="openLetter()">
+        💌
+        <p>กดเปิดจดหมายจากม่อน</p>
+    </div>
+</div>
+
+<div id="mainPage" style="display:none;">
+    <div class="card">
+        <h1>🥺 ขอโทษนะ 🩷</h1>
+
+        <p>
+            ขอโทษที่พูดจาไม่ดี แล้วพาทะเลาะตลอดเลย<br>
+            ม่อนขอโทษครับ 🥺<br>
+            ม่อนมาง้ออรครับ 💖
+        </p>
+
+        <div class="choice">
+            <label>
+                <input type="radio" name="answer" onclick="happy()">
+                ง้อ 💕
+            </label>
+
+            <label>
+                <input type="radio" name="answer" onclick="sad()">
+                ชิชิงอน 😤
+            </label>
+        </div>
+
+        <div id="result"></div>
+    </div>
+</div>
+
+<script>
+function openLetter(){
+    document.getElementById("letterPage").style.display="none";
+    document.getElementById("mainPage").style.display="block";
+}
+
+function happy(){
+    document.getElementById("result").innerHTML =
+    "🎉🎊💖 เย้~ อรอ้วนหายงอนแล้วววว! 🥰✨🩷";
+}
+
+function sad(){
+    document.getElementById("result").innerHTML =
+    "🥺💔 ฮืออม่อนผิดไปแล้ว แต่จะง้อต่อนะครับ 🌹";
+}
+</script>
+
+<style>
+.envelope{
+    text-align:center;
+    cursor:pointer;
+    animation: float 2s ease-in-out infinite;
+}
+
+.envelope{
+    font-size:120px;
+}
+
+.envelope p{
+    font-size:24px;
+    color:#ff5c9f;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+    100%{transform:translateY(0);}
+}
+</style>
+
+</body>
